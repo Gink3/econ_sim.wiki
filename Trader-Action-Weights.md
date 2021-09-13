@@ -6,9 +6,9 @@ Currently I need to create a set of weights to determine trader actions
 Looks like a decent option for selecting different actions. It would allow me to explicitly check for certain behavior, but might limit the adaptability of the model. 
 
 | Pros                                  | Cons |
-| :---------:                           | :-----: |
+| :---------                          | :----- |
 |  Easy to setup                        | Can limit adaptability |
-|  If shallow can be inexpensive to run | * Can be challenging to add nodes at large depths |
+|  If shallow can be inexpensive to run | Can be challenging to add nodes at large depths |
 
 
 ## Neural Nets
