@@ -13,3 +13,9 @@ Looks like a decent option for selecting different actions. It would allow me to
 
 ## Neural Nets
 Neural Networks are my go to currently. I am looking at using the [Neuroflow](https://docs.rs/neuroflow/0.1.3/neuroflow/) crate for rust. This could be used with a genetic algorithm to increase the fitness in traders and would be more adaptable to events, which are a planned feature of the simulation. 
+
+Currently looking at a few different crates to use implementing the neural nets in rust.
+* [nn](https://crates.io/crates/nn)
+* [rusty-machine](https://athemathmo.github.io/rusty-machine/doc/rusty_machine/index.html)
+
+
