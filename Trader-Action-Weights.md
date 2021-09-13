@@ -23,7 +23,7 @@ Currently looking at a few different crates to use implementing the neural nets 
 1. Current stock for sale
 2. Stock Price
 3. Current stock holdings
-4. Recent Price change (Daily Derivative)
+4. Recent Price change (Daily or weekly?)
 
 ### Output
 2 output nodes
