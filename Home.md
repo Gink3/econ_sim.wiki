@@ -4,6 +4,13 @@ This is a multi-agent simulation of a cyclical economy looking to mimic the ways
 ## Simulation Goals
 This simulation looks to see emergent behavior in the trader agents analogous to real world behavior without providing outside data. Specifically looking for reactions to various events such as a recession or new economic regulations being added.
 
+## Markets
+The finished simulation consist of different markets. Which market each good will be used in will be defined later for new businesses to create production chains.
+* Stock market
+* Raw goods
+* Intermediate products
+* Retail
+
 ## Agents
 Current Agents
 * Traders (Traders only stocks of companies)
